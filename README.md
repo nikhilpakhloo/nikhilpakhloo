@@ -24,11 +24,12 @@
 
 ```ts
 const nikhil = {
-  role        : "React Native Developer",
-  experience  : "2 years",
+  role        : "Mobile Application Developer | React Native & Flutter Developer",
+  experience  : "3 years",
   location    : "Mohali, Punjab 🇮🇳",
-  
+
   superPowers : [
+    "React Native & Flutter cross-platform app development",
     "React Native New Architecture (Fabric, TurboModules, JSI)",
     "AI-powered mobile apps using LangChain + RAG + LLMs",
     "Offline-first architecture & real-time systems",
@@ -36,9 +37,10 @@ const nikhil = {
     "CI/CD pipelines via GitHub Actions + Fastlane",
   ],
 
-  building    : "Production apps serving 25,000+ active users",
+  building    : "Production mobile apps serving 25,000+ active users",
   funFact     : "I've shipped bugfixes into React Native Core that Meta engineers reviewed ✅",
 };
+
 ```
 
 ---
